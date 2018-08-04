@@ -1,0 +1,6 @@
+Welcome to the https://github.com/Cristie/issues[issues] Wiki.
+
+https://guides.github.com/features/issues/[Mastering Issues]
+
+
+Copyright(c)Christine Sindelar. All Rights Reserved.
